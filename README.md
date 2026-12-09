@@ -16,27 +16,27 @@
 
 ---
 
-## 01｜30 秒上手（选适合你的方式）
+## 01｜30 秒上手（按你平时用的 AI 选一种即可）
 
-### 方式 A｜小白零门槛（豆包 / ChatGPT / DeepSeek / Kimi 手机或网页端）
-无需下载代码、无需配环境：
+### 方式 A｜日常聊天 AI（最简单，推荐 90% 的朋友先用这个）
+适用于 **豆包、ChatGPT、DeepSeek、Kimi、元宝、千问、WorkBuddy 等等** 手机或网页端常用 AI，无需下载、无需配环境：
 1. 打开本仓库中的 [QUICKSTART-PROMPT.md](QUICKSTART-PROMPT.md)；
 2. 完整复制里面的提示词，发给任意常用 AI 对话框；
-3. 直接按提示回复数字开练（练完可一键复制复盘记录，或复制到 Excel / 飞书表格）。
+3. 按提示回复数字开练（练完可一键复制复盘记录，或直接粘贴进 Excel / 飞书表格）。
 
-### 方式 B｜支持安装 Skill 的 AI 工具（Claude Code / Codex / Cursor 等）
-把本仓库链接交给工具并发送：
+### 方式 B｜能装 Skill / 操作电脑文件的 AI 助手（进阶版，支持自动导出 Excel）
+适用于 **WorkBuddy、Claude Code、Cursor、Codex 等** 支持安装 Skill、能读取链接或操作本地文件的电脑端 AI 工具。直接把本仓库链接发给它并发送：
 
 ```text
-请从此 GitHub 仓库安装 nihongo-kaiwa-practice Skill。
-请完整读取 SKILL.md，并保留 curriculum、references 和 scripts 支持文件。
-安装后直接显示主菜单。
+请帮我从这个 GitHub 仓库安装 nihongo-kaiwa-practice Skill，
+完整读取 SKILL.md 以及 curriculum、references、scripts 文件夹。
+安装完成后直接显示主菜单。
 https://github.com/zqq41858350-cmd/nihongo-kaiwa-practice
 ```
 
-或在 GitHub 点击 **Code → Download ZIP**，解压后导入包含 `SKILL.md` 的文件夹。
+或者点击页面上的 **Code → Download ZIP**，解压后把包含 `SKILL.md` 的文件夹导入你的 AI 工具即可。
 
-> 预习、动词热身、引导对话、口语体检卡与聊天框复盘记录**无需 Python**；仅「自动追加导出本地 Excel（`.xlsx`）与自动查到期复习」需要 Python 3 和工具的本地文件执行能力。
+> 预习、动词热身、引导对话、口语体检卡与聊天框复盘记录**在所有 AI 里都能直接用**；只有“自动在电脑里生成/追加本地 Excel（`.xlsx`）表格”需要方式 B 且电脑装有 Python 3。
 
 ---
 

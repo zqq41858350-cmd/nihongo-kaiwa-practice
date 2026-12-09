@@ -1,6 +1,6 @@
 # 单文件即用版 Prompt（小白 30 秒上手）
 
-把下方分隔线里的内容**完整复制**，发送给 **豆包 / ChatGPT / DeepSeek / Kimi / Claude** 等任意 AI，即可直接开启 **Quinn 日语口语陪练闭环**（无需下载仓库、无需 Python）。
+把下方分隔线里的内容**完整复制**，发送给 **豆包、ChatGPT、DeepSeek、Kimi、元宝、千问、WorkBuddy 等等** 任意常用 AI，即可直接开启 **Quinn 日语口语陪练闭环**（无需下载仓库、无需配置环境）。
 
 ---
 
