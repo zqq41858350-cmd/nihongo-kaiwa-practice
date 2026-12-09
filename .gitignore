@@ -6,3 +6,4 @@ __pycache__/
 sessions/
 学习记录/
 训练记录/
+*.xlsx
